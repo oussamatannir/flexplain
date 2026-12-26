@@ -1,0 +1,20 @@
+# local tools and build output
+.vercel/
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
