@@ -1,0 +1,6 @@
+{"id":"glute-bridge","duration":3.6,"still":1.35,"turn":65,
+ "keys":[
+  {"time":0,"hips":[0,0.105,0],"pitch":-91,"angles":{"spine":{"flexion":0},"neck":{"flexion":1},"upper_arm":{"flexion":-5},"radius":{"supination":-150}},"at":{"sole":[0.12,0,0.55,14,0],"palm":[0.29,0,-0.01,10,0],"elbow":[1,0.1,0]}},
+  {"time":1.1,"hips":[0,0.278,-0.02],"pitch":-110,"angles":{"spine_04":{"flexion":4},"spine_05":{"flexion":7},"neck":{"flexion":6}}},
+  {"time":1.6,"like":1},{"time":3.1,"like":0}
+ ]}

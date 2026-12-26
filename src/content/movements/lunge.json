@@ -1,0 +1,8 @@
+{"id":"lunge","duration":4.2,"still":1.95,"turn":60,
+ "keys":[
+  {"time":0,"hips":[0,0.876,-0.2],"pitch":1,"angles":{"spine":{"flexion":0},"neck":{"flexion":0},"upper_arm":{"flexion":-2,"abduction":11},"forearm":{"flexion":14},"radius":{"supination":-60}},"at":{"sole_l":[0.11,0,-0.13,10,0],"sole_r":[0.11,0,-0.13,10,0]}},
+  {"time":0.5,"hips":[0,0.86,-0.03],"pitch":3,"at":{"sole_l":[0.115,0.12,0.3,10,8],"sole_r":[0.11,0,-0.13,8,22]}},
+  {"time":0.95,"hips":[0,0.755,0.19],"pitch":5,"at":{"sole_l":[0.12,0,0.7,10,0],"sole_r":[0.11,0,-0.13,6,48]}},
+  {"time":1.8,"hips":[0,0.505,0.2],"pitch":8,"at":{"sole_r":[0.11,0,-0.13,6,76]}},
+  {"time":2.05,"like":3},{"time":2.8,"like":2},{"time":3.25,"like":1},{"time":3.75,"like":0}
+ ]}

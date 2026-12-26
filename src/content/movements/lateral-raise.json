@@ -1,0 +1,6 @@
+{"id":"lateral-raise","duration":3.6,"still":1.3,"turn":18,"props":[{"kind":"dumbbell","at":"hand_r"},{"kind":"dumbbell","at":"hand_l"}],
+ "keys":[
+  {"time":0,"hips":[0,0.88,0.015],"pitch":2,"angles":{"spine":{"flexion":0},"neck":{"flexion":0},"scapula":{"elevation":-3},"upper_arm":{"abduction":2,"flexion":4,"rotation":-10},"forearm":{"flexion":14},"radius":{"supination":-80},"hand":{"deviation":-14}},"at":{"sole":[0.13,0,0.09,14,0]}},
+  {"time":1.2,"angles":{"upper_arm":{"abduction":84,"horizontal":18,"rotation":-22},"radius":{"supination":-95}}},
+  {"time":1.45,"like":1},{"time":3.1,"like":0}
+ ]}

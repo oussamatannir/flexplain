@@ -1,0 +1,7 @@
+{"id":"floor-w-raise","duration":3.6,"still":1.4,"turn":125,
+ "keys":[
+  {"time":0,"hips":[0,0.122,0],"pitch":87,"angles":{"spine":{"flexion":-0.5},"neck":{"flexion":0},"thigh":{"flexion":2},"shin":{"flexion":5},"foot":{"dorsiflexion":-56},"scapula":{"protraction":10,"elevation":0},"upper_arm":{"abduction":55,"flexion":10},"forearm":{"flexion":95},"radius":{"supination":-80}},
+   "at":{"near":[0.44,0.66,0.09,-90,0,-1,0,0],"elbow":[1,0,-0.8]}},
+  {"time":1.1,"angles":{"spine":{"flexion":-1.5},"neck":{"flexion":-2},"scapula":{"protraction":-18,"elevation":-4}},"at":{"near":[0.44,0.65,-0.08,-90,0,-1,0,0],"elbow":[1,0.6,-0.8]}},
+  {"time":2.0,"like":1},{"time":3.2,"like":0}
+ ]}

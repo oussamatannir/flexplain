@@ -1,0 +1,8 @@
+{"id":"russian-twist","duration":3.6,"still":0.15,"turn":35,
+ "keys":[
+  {"time":0,"hips":[0,0.108,-0.12],"pitch":-42,"yaw":-4,"angles":{"spine":{"flexion":2,"rotation":-7},"neck":{"flexion":3,"rotation":-3},"scapula":{"protraction":6},"upper_arm":{"flexion":45},"forearm":{"flexion":60},"radius":{"supination":-85}},
+   "at":{"sole":[0.12,0,0.5,12,0],"near":[0.005,0.27,0.34,0,-90,-1,0,0],"elbow":[0.7,-1,-0.3]}},
+  {"time":0.3,"like":0},
+  {"time":1.8,"yaw":4,"angles":{"spine":{"rotation":7},"neck":{"rotation":3}}},
+  {"time":2.1,"like":2}
+ ]}

@@ -9,7 +9,7 @@ const rules = JSON.parse(readFileSync('vercel.json', 'utf8')).headers[0].headers
 export default defineConfig({
   base: './',
   plugins: [react(), offline()],
-  build: { target: 'es2022', sourcemap: false },
+  build: { target: 'es2022', sourcemap: false, license: { fileName: 'licenses.md' } },
   preview: { headers: Object.fromEntries(rules.map((h) => [h.key, h.value])) },
   test: { include: ['src/**/*.test.ts'] },
 });

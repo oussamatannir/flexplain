@@ -1,0 +1,7 @@
+{"id":"lying-leg-raise","duration":4.4,"still":0.75,"turn":65,
+ "keys":[
+  {"time":0,"hips":[0,0.106,0.05],"pitch":-91,"angles":{"spine":{"flexion":1},"neck":{"flexion":3},"thigh":{"flexion":10,"rotation":-14},"shin":{"flexion":4},"foot":{"dorsiflexion":-18},"upper_arm":{"flexion":-5},"radius":{"supination":-150}},"at":{"palm":[0.27,0,0.05,8,0],"elbow":[1,0.1,0]}},
+  {"time":0.2,"like":0},
+  {"time":1.5,"hips":[0,0.106,0.05],"pitch":-92,"angles":{"thigh":{"flexion":86},"foot":{"dorsiflexion":-10}}},
+  {"time":1.75,"like":2},{"time":4.1,"like":0}
+ ]}

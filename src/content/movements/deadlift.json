@@ -1,0 +1,9 @@
+{"id":"deadlift","duration":5,"still":0.55,"turn":50,"props":[{"kind":"barbell","at":"hands"}],
+ "keys":[
+  {"time":0,"hips":[0,0.55,-0.335],"pitch":63,"angles":{"spine":{"flexion":0},"neck":{"flexion":-6},"scapula":{"protraction":6},"radius":{"supination":-150}},"at":{"sole":[0.13,0,0.09,14,0],"grip":[0.29,0.215,0.06,0,0],"elbow":[0.7,0,-1]}},
+  {"time":0.25,"like":0},
+  {"time":0.95,"hips":[0,0.72,-0.29],"pitch":53,"angles":{"neck":{"flexion":-5}},"at":{"grip":[0.29,0.468,0.06,0,0]}},
+  {"time":1.35,"hips":[0,0.8,-0.17],"pitch":30,"angles":{"neck":{"flexion":-3}},"at":{"grip":[0.29,0.685,0.065,0,0]}},
+  {"time":1.75,"hips":[0,0.878,-0.015],"pitch":1,"angles":{"neck":{"flexion":0},"scapula":{"protraction":0}},"at":{"grip":[0.29,0.83,0.075,0,0]}},
+  {"time":2.35,"like":4},{"time":3.0,"like":3},{"time":3.6,"like":2},{"time":4.6,"like":0}
+ ]}

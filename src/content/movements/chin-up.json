@@ -1,0 +1,7 @@
+{"id":"chin-up","duration":4.6,"still":1.55,"turn":35,"props":[{"kind":"pull-up-bar","y":2.17,"z":0}],
+ "keys":[
+  {"time":0,"hips":[0,1.036,-0.01],"pitch":0,"angles":{"neck":{"flexion":-3},"scapula":{"elevation":6},"upper_arm":{"flexion":165},"forearm":{"flexion":5},"thigh":{"flexion":2},"shin":{"flexion":28},"foot":{"dorsiflexion":-28}},"at":{"grip":[0.2,2.17,0,180,0],"elbow":[0.25,-0.2,1]}},
+  {"time":0.75,"hips":[0,1.34,-0.09],"pitch":-7,"angles":{"scapula":{"elevation":-4},"upper_arm":{"flexion":100},"forearm":{"flexion":85},"thigh":{"flexion":8}}},
+  {"time":1.5,"hips":[0,1.58,-0.13],"pitch":-10,"angles":{"neck":{"flexion":-6},"scapula":{"elevation":-8},"upper_arm":{"flexion":40},"forearm":{"flexion":138}}},
+  {"time":1.75,"like":2},{"time":2.8,"like":1},{"time":4.0,"like":0}
+ ]}

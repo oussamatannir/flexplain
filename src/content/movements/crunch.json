@@ -1,0 +1,7 @@
+{"id":"crunch","duration":3.4,"still":1.2,"turn":65,
+ "keys":[
+  {"time":0,"hips":[0,0.103,0.08],"pitch":-90,"angles":{"spine":{"flexion":0},"neck":{"flexion":2},"scapula":{"protraction":-6},"upper_arm":{"abduction":95,"rotation":80},"forearm":{"flexion":130},"radius":{"supination":-150}},
+   "at":{"sole":[0.13,0,0.53,14,0],"near":[0.165,0.7,0,-30,30,0,0,1],"elbow":[1,0.1,0.1]}},
+  {"time":1.0,"hips":[0,0.1,0.08],"pitch":-93,"angles":{"spine_01":{"flexion":4},"spine_02":{"flexion":8},"spine_03":{"flexion":11},"spine_04":{"flexion":12},"spine_05":{"flexion":10},"neck":{"flexion":4},"scapula":{"protraction":0}}},
+  {"time":1.4,"like":1},{"time":2.9,"like":0}
+ ]}

@@ -1,0 +1,7 @@
+{"id":"stand","duration":6,"still":0,"turn":0,
+ "keys":[
+  {"time":0,"hips":[0,0.879,0.02],"pitch":0,"angles":{"spine":{"flexion":0.4},"neck":{"flexion":-1},"scapula":{"elevation":0,"protraction":0},"upper_arm":{"flexion":2,"abduction":-6},"forearm":{"flexion":11},"radius":{"supination":-78}},"at":{"sole":[0.125,0,0.07,20,0]}},
+  {"time":1.4,"hips":[0.012,0.879,0.022],"roll":0.5},
+  {"time":2.5,"angles":{"spine":{"flexion":-0.6},"neck":{"flexion":0},"scapula":{"elevation":2.2,"protraction":-1.5},"upper_arm":{"flexion":1,"abduction":-5}}},
+  {"time":4.2,"hips":[-0.012,0.879,0.018],"roll":-0.5}
+ ]}

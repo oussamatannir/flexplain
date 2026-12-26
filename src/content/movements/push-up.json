@@ -1,0 +1,7 @@
+{"id":"push-up","duration":3.4,"still":1.55,"turn":62,
+ "keys":[
+  {"time":0,"hips":[0,0.37,-0.058],"pitch":71.7,"angles":{"spine":{"flexion":0},"neck":{"flexion":-4},"scapula":{"protraction":10},"upper_arm":{"flexion":68},"radius":{"supination":-146},"hand":{"flexion":-92}},"at":{"sole":[0.07,0,-0.85,6,68],"palm":[0.3,0,0.41,6,0],"elbow":[1,0.4,-0.6]}},
+  {"time":0.75,"hips":[0,0.255,-0.027],"pitch":78.3,"at":{"sole":[0.07,0,-0.85,6,75]},"angles":{"scapula":{"protraction":0}}},
+  {"time":1.45,"hips":[0,0.148,-0.01],"pitch":86,"at":{"sole":[0.07,0,-0.85,6,79]},"angles":{"scapula":{"protraction":-12}}},
+  {"time":1.65,"like":2},{"time":2.15,"like":1},{"time":2.8,"like":0}
+ ]}

@@ -1,0 +1,9 @@
+{"id":"incline-dumbbell-press","duration":3.8,"still":1.6,"turn":55,
+ "props":[{"kind":"dumbbell","at":"hand_r"},{"kind":"dumbbell","at":"hand_l"},{"kind":"bench","z":0,"seat":0.43,"incline":30,"turn":180}],
+ "keys":[
+  {"time":0,"hips":[0,0.53,0.03],"pitch":-60,"angles":{"neck":{"flexion":2},"scapula":{"protraction":-8},"upper_arm":{"flexion":110,"abduction":10},"forearm":{"flexion":15},"radius":{"supination":-150}},
+   "at":{"sole":[0.25,0,0.47,20,0],"grip":[0.2,1.35,-0.38,8,0],"elbow":[1,-1,0.5]}},
+  {"time":0.8,"at":{"grip":[0.29,1.13,-0.345,14,0]}},
+  {"time":1.5,"angles":{"scapula":{"protraction":-16}},"at":{"grip":[0.36,0.905,-0.31,20,0]}},
+  {"time":1.7,"like":2},{"time":2.3,"like":1},{"time":3.0,"like":0}
+ ]}

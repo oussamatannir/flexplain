@@ -1,0 +1,5 @@
+{"id":"plank","duration":5,"still":1,"turn":62,
+ "keys":[
+  {"time":0,"hips":[0,0.23,-0.04],"pitch":81.5,"angles":{"spine":{"flexion":0.4},"neck":{"flexion":-3},"scapula":{"protraction":8},"upper_arm":{"flexion":80},"forearm":{"flexion":90},"radius":{"supination":-150},"hand":{"flexion":-4}},"at":{"sole":[0.07,0,-0.87,6,74],"forearm":[0.17,0,0.455,-8,0.03]}},
+  {"time":2.5,"hips":[0,0.234,-0.04],"angles":{"spine":{"flexion":-0.2},"scapula":{"protraction":10}}}
+ ]}

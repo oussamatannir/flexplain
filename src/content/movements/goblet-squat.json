@@ -1,0 +1,8 @@
+{"id":"goblet-squat","duration":4.2,"still":1.9,"turn":38,"props":[{"kind":"dumbbell","at":"both"}],
+ "keys":[
+  {"time":0,"hips":[0,0.868,0.01],"pitch":0,"angles":{"neck":{"flexion":0},"upper_arm":{"flexion":40,"abduction":0,"rotation":0},"forearm":{"flexion":120},"radius":{"supination":-80},"hand":{"flexion":-85}},
+   "at":{"sole":[0.25,0,0.09,33,0],"dumbbell":[0.375,0.205,0],"near":[0.045,0.46,0.205,-90,0,-0.85,0.55,0],"elbow":[0.4,-1,0.3]}},
+  {"time":0.8,"hips":[0,0.735,-0.11],"pitch":19},
+  {"time":1.75,"hips":[0,0.385,-0.195],"pitch":32,"angles":{"neck":{"flexion":-4}}},
+  {"time":2.0,"like":2},{"time":2.75,"like":1},{"time":3.5,"like":0}
+ ]}

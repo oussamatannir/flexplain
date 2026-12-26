@@ -1,0 +1,7 @@
+{"id":"dumbbell-shoulder-press","duration":3.6,"still":1.5,"turn":25,"props":[{"kind":"dumbbell","at":"hand_r"},{"kind":"dumbbell","at":"hand_l"}],
+ "keys":[
+  {"time":0,"hips":[0,0.88,0.015],"pitch":-1,"angles":{"spine":{"flexion":0},"neck":{"flexion":0},"scapula":{"elevation":0},"upper_arm":{"flexion":20,"abduction":50},"forearm":{"flexion":130},"radius":{"supination":-150}},"at":{"sole":[0.14,0,0.09,16,0],"grip":[0.34,1.43,0.07,12,0],"elbow":[1,-1,0.4]}},
+  {"time":0.65,"angles":{"upper_arm":{"flexion":50,"abduction":80}},"at":{"grip":[0.34,1.65,0.06,8,0]}},
+  {"time":1.35,"angles":{"scapula":{"elevation":8},"upper_arm":{"flexion":100,"abduction":100},"forearm":{"flexion":10}},"at":{"grip":[0.2,2.008,0.025,0,0]}},
+  {"time":1.65,"like":2},{"time":2.5,"like":1},{"time":3.2,"like":0}
+ ]}

@@ -1,0 +1,11 @@
+{"id":"one-arm-row","duration":3.3,"still":1.2,"turn":-55,
+ "props":[{"kind":"dumbbell","at":"hand_r"},{"kind":"bench","x":0.125,"z":0.023,"seat":0.43,"incline":31.3,"turn":0}],
+ "keys":[
+  {"time":0,"hips":[0,0.8429,-0.2264],"pitch":57,"angles":{"spine":{"flexion":-1,"rotation":0.5},"neck":{"flexion":-5},"thigh_l":{"flexion":84},"shin_l":{"flexion":115},"foot_l":{"dorsiflexion":-45},"toes_l":{"extension":-10},
+    "scapula_l":{"protraction":6},"upper_arm_l":{"flexion":67,"abduction":-14,"rotation":11},"forearm_l":{"flexion":6},"radius_l":{"supination":-150},"hand_l":{"flexion":-91,"deviation":-16},
+    "scapula_r":{"protraction":10,"elevation":0},"upper_arm_r":{"flexion":39,"abduction":1,"rotation":0},"forearm_r":{"flexion":7.5},"radius_r":{"supination":-90.4},"hand_r":{"flexion":0,"deviation":-14}},
+   "at":{"sole_r":[0.3161,0,-0.1456,31.4,0],"knee_l":[0.0801,0.4234,-0.038,6.9],"palm_l":[0.17,0.6819,0.4373,27.5,31.3]}},
+  {"time":0.55,"angles":{"spine":{"rotation":0},"scapula_r":{"protraction":-2},"upper_arm_r":{"flexion":10,"abduction":3},"forearm_r":{"flexion":27.5},"radius_r":{"supination":-85.7}}},
+  {"time":1.1,"angles":{"spine":{"rotation":-0.7},"scapula_r":{"protraction":-14},"upper_arm_r":{"flexion":-32,"abduction":9},"forearm_r":{"flexion":69.2},"radius_r":{"supination":-72}}},
+  {"time":1.35,"like":2},{"time":2.1,"like":1},{"time":2.95,"like":0}
+ ]}

@@ -16,9 +16,13 @@ export interface View {
   /** 1 = whole body fills about 80 percent of the height. */
   zoom?: number;
 }
+export interface PlayOptions {
+  /** What is on the bar in barbell moves. Default 'big'. Changing it does not restart the movement. */
+  plates?: 'none' | 'small' | 'big';
+}
 export interface Stage {
   /** Plays a movement, or stands still with quiet breathing for null. Blends from the current pose. */
-  play(id: ExerciseId | null): void;
+  play(id: ExerciseId | null, options?: PlayOptions): void;
   pause(paused: boolean): void;
   /** 0 to 1 per muscle. `strong` for main muscles or heavy recent work. Blends over about half a second. */
   tint(muscles: Partial<Record<MuscleId, number>>): void;

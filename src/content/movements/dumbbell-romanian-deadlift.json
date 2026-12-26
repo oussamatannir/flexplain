@@ -1,0 +1,8 @@
+{"id":"dumbbell-romanian-deadlift","duration":4.4,"still":1.9,"turn":65,"props":[{"kind":"dumbbell","at":"hand_r"},{"kind":"dumbbell","at":"hand_l"}],
+ "keys":[
+  {"time":0,"hips":[0,0.874,0],"pitch":2,"angles":{"spine":{"flexion":0},"neck":{"flexion":0},"scapula":{"protraction":2},"radius":{"supination":-150}},
+   "at":{"sole":[0.13,0,0.09,14,0],"grip":[0.18,0.812,0.12,20,0],"elbow":[0.6,0,-1]}},
+  {"time":0.9,"hips":[0,0.84,-0.13],"pitch":35,"angles":{"neck":{"flexion":-3}},"at":{"grip":[0.18,0.658,0.12,20,0]}},
+  {"time":1.8,"hips":[0,0.81,-0.25],"pitch":67,"angles":{"neck":{"flexion":-5}},"at":{"grip":[0.18,0.43,0.12,20,0]}},
+  {"time":2.0,"like":2},{"time":2.8,"like":1},{"time":3.6,"like":0}
+ ]}

@@ -1,0 +1,7 @@
+{"id":"pull-up","duration":4.6,"still":1.55,"turn":155,"props":[{"kind":"pull-up-bar","y":2.17,"z":0}],
+ "keys":[
+  {"time":0,"hips":[0,1.095,-0.01],"pitch":0,"angles":{"neck":{"flexion":-3},"scapula":{"elevation":6},"upper_arm":{"flexion":80,"abduction":130},"forearm":{"flexion":8},"radius":{"supination":-150},"thigh":{"flexion":2},"shin":{"flexion":30},"foot":{"dorsiflexion":-28}},"at":{"grip":[0.36,2.17,0,0,0],"elbow":[1,-0.6,0.25]}},
+  {"time":0.75,"hips":[0,1.33,-0.08],"pitch":-7,"angles":{"scapula":{"elevation":-4},"upper_arm":{"flexion":50,"abduction":80},"forearm":{"flexion":85},"thigh":{"flexion":8}}},
+  {"time":1.5,"hips":[0,1.565,-0.12],"pitch":-11,"angles":{"neck":{"flexion":-6},"scapula":{"elevation":-8},"upper_arm":{"flexion":10,"abduction":40},"forearm":{"flexion":130}}},
+  {"time":1.75,"like":2},{"time":2.8,"like":1},{"time":4.0,"like":0}
+ ]}

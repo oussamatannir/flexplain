@@ -1,0 +1,8 @@
+{"id":"hands-raised-push-up","duration":3.4,"still":1.55,"turn":62,
+ "props":[{"kind":"bench","x":-0.2,"z":0.5,"seat":0.43,"incline":0,"turn":90}],
+ "keys":[
+  {"time":0,"hips":[0,0.607,-0.142],"pitch":50.9,"angles":{"spine":{"flexion":0},"neck":{"flexion":-4},"scapula":{"protraction":10},"upper_arm":{"flexion":60,"abduction":10,"rotation":-20},"radius":{"supination":-146},"hand":{"flexion":-80}},"at":{"sole":[0.07,0,-0.75,6,50],"palm":[0.3,0.43,0.41,6,0],"elbow":[1,0.4,-0.6]}},
+  {"time":0.75,"hips":[0,0.53,-0.07],"pitch":58.5,"at":{"sole":[0.07,0,-0.75,6,57]},"angles":{"scapula":{"protraction":0}}},
+  {"time":1.45,"hips":[0,0.427,-0.005],"pitch":67,"at":{"sole":[0.07,0,-0.75,6,65]},"angles":{"scapula":{"protraction":-12}}},
+  {"time":1.65,"like":2},{"time":2.15,"like":1},{"time":2.8,"like":0}
+ ]}

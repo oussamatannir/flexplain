@@ -1,0 +1,7 @@
+{"id":"bent-over-row","duration":3.4,"still":1.2,"turn":55,"props":[{"kind":"barbell","at":"hands"}],
+ "keys":[
+  {"time":0,"hips":[0,0.76,-0.27],"pitch":55,"angles":{"spine":{"flexion":0},"neck":{"flexion":-6},"scapula":{"protraction":10},"radius":{"supination":-150}},"at":{"sole":[0.14,0,0.09,14,0],"grip":[0.29,0.485,0.125,0,0],"elbow":[0.35,1,-0.6]}},
+  {"time":0.55,"angles":{"scapula":{"protraction":-2}},"at":{"grip":[0.29,0.62,0.06,0,0]}},
+  {"time":1.1,"angles":{"scapula":{"protraction":-16}},"at":{"grip":[0.29,0.755,-0.03,0,0]}},
+  {"time":1.35,"like":2},{"time":2.1,"like":1},{"time":3.0,"like":0}
+ ]}

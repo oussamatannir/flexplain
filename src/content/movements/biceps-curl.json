@@ -1,0 +1,9 @@
+{"id":"biceps-curl","duration":3.4,"still":0.95,"turn":35,"props":[{"kind":"dumbbell","at":"hand_r"},{"kind":"dumbbell","at":"hand_l"}],
+ "keys":[
+  {"time":0,"hips":[0,0.88,0.015],"pitch":1,"angles":{"spine":{"flexion":0},"neck":{"flexion":0},"scapula":{"protraction":0},"upper_arm":{"flexion":2,"abduction":6,"rotation":4},"forearm":{"flexion":8},"radius":{"supination":-10}},
+   "at":{"sole":[0.13,0,0.09,14,0],"grip":[0.325,0.825,0.05,180,0],"elbow":[0.3,-1,-0.5]}},
+  {"time":0.45,"at":{"grip":[0.325,0.93,0.255,180,0]}},
+  {"time":0.85,"at":{"grip":[0.32,1.13,0.325,180,0]}},
+  {"time":1.3,"at":{"grip":[0.3,1.345,0.2,180,0]}},
+  {"time":1.5,"like":3},{"time":2.0,"like":2},{"time":2.5,"like":1},{"time":3.1,"like":0}
+ ]}

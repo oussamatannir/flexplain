@@ -1,0 +1,7 @@
+{"id":"overhead-press","duration":3.8,"still":1.55,"turn":35,"props":[{"kind":"barbell","at":"hands"}],
+ "keys":[
+  {"time":0,"hips":[0,0.88,0.02],"pitch":-3,"angles":{"spine":{"flexion":0},"neck":{"flexion":-6},"scapula":{"elevation":0},"upper_arm":{"flexion":35},"forearm":{"flexion":130},"radius":{"supination":-150}},"at":{"sole":[0.14,0,0.09,16,0],"grip":[0.25,1.41,0.125,0,0],"elbow":[0.35,-1,0.4]}},
+  {"time":0.55,"hips":[0,0.88,0.03],"pitch":-5,"angles":{"neck":{"flexion":-9},"upper_arm":{"flexion":80}},"at":{"grip":[0.25,1.6,0.135,0,0]}},
+  {"time":1.4,"hips":[0,0.88,0.0],"pitch":0,"angles":{"neck":{"flexion":0},"scapula":{"elevation":10},"upper_arm":{"flexion":165},"forearm":{"flexion":10}},"at":{"grip":[0.25,1.995,0.01,0,0]}},
+  {"time":1.75,"like":2},{"time":2.75,"like":1},{"time":3.35,"like":0}
+ ]}
