@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { exercise, EXERCISES, MUSCLE_NAMES } from '../../content/exercises.ts';
 import { LINE_COLOURS } from '../../contracts/body3d.ts';
 import type { Exercise, ExerciseId, Slot, Snapshot } from '../../contracts/types.ts';
-import { Icon, Reasons, Title, useNow, useWide } from '../bits.tsx';
+import { Icon, Reasons, Title, useNow, useTight, useWide } from '../bits.tsx';
 import { asset, HOWTO, PHOTOS } from '../content.ts';
 import { engine } from '../deps.ts';
 import { ago, lowerFirst, nameList, num, plural } from '../format.ts';
@@ -48,6 +48,7 @@ export function Exercises() {
 
 export function ExerciseDetail({ id, snap }: { id: ExerciseId; snap: Snapshot | null }) {
   const wide = useWide();
+  const tight = useTight();
   const now = useNow();
   const e = exercise(id);
   const ready = useReadyMoves();
@@ -58,7 +59,7 @@ export function ExerciseDetail({ id, snap }: { id: ExerciseId; snap: Snapshot | 
   const photo = PHOTOS[id];
   const today = engine.dayOf(now);
   const [tab, setTab] = useState<'how' | 'why'>('how');
-  useScene({ play: id, tint: tintOf(id), line: e.slot, view: { across: wide ? 0.55 : 0.5, zoom: 0.96 } });
+  useScene({ play: id, tint: tintOf(id), line: e.slot, view: { across: tight ? 0.6 : wide ? 0.55 : 0.5, zoom: tight ? 0.8 : 0.96 } });
   const past = snap ? engine.history(snap, id).slice(-3).reverse() : [];
   const p = snap && past.length ? engine.prescribe(snap, id, now) : null;
   return (

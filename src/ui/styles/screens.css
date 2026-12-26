@@ -300,6 +300,12 @@ aside.why { position: fixed; z-index: 2; right: var(--pad); bottom: 26px; max-he
   .welcome { width: 440px; }
   .change { gap: 30px; }
 }
+/* squarish windows: the body stands between the text and a narrower card (see useTight) */
+@media (min-width: 821px) and (max-width: 1240px) and (max-aspect-ratio: 3/2) {
+  .demo, .facts, aside.why { width: 280px; }
+  .demo .photo, .facts .photo { height: 120px; }
+}
+@media (min-width: 821px) and (max-width: 1100px) and (max-aspect-ratio: 3/2) { .demo .photo { display: none; } }
 @media (min-width: 821px) and (max-height: 640px) {
   .demo .photo { height: 112px; }
   .welcome h1 { font-size: 60px; }

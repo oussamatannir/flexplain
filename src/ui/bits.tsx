@@ -11,6 +11,8 @@ const query = (q: string) => () => {
   return useSyncExternalStore((f) => { m.addEventListener('change', f); return () => m.removeEventListener('change', f); }, () => m.matches);
 };
 export const useWide = query('(min-width: 821px)');
+/** Squarish windows, such as a tablet on its side: less room between the text and the card. */
+export const useTight = query('(min-width: 821px) and (max-width: 1240px) and (max-aspect-ratio: 3/2)');
 export const useLow = query('(min-width: 821px) and (max-height: 700px)');
 export const useSystemCalm = query('(prefers-reduced-motion: reduce)');
 /** The clock, moving once every `ms` and whenever the tab comes back. */

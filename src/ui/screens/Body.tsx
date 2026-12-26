@@ -1,7 +1,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import { exercise, EXERCISES, MUSCLE_NAMES } from '../../content/exercises.ts';
 import type { LoadWord, MuscleId, Snapshot } from '../../contracts/types.ts';
-import { Icon, Title, useNow, useWide } from '../bits.tsx';
+import { Icon, Title, useNow, useTight, useWide } from '../bits.tsx';
 import { engine } from '../deps.ts';
 import { ago, dateOf, longDate, nameList, plural } from '../format.ts';
 import { lineOf } from '../lines.ts';
@@ -15,6 +15,7 @@ const MUSCLES = Object.keys(MUSCLE_NAMES) as MuscleId[];
 
 export function Body({ snap, picked }: { snap: Snapshot; picked: string | undefined }) {
   const wide = useWide();
+  const tight = useTight();
   const now = useNow();
   const ready = useReadyMoves();
   const known = EXERCISES.filter((e) => !ready?.length || ready.includes(e.id));
@@ -29,7 +30,7 @@ export function Body({ snap, picked }: { snap: Snapshot; picked: string | undefi
   // The same colour scale on every day: six recent sets are the strongest colour.
   const tint = Object.fromEntries(MUSCLES.map((m) => [m, Math.min(1, Math.round((loads[m].value / 6) * 50) / 50)])) as Record<MuscleId, number>;
   const pick = useCallback((m: MuscleId | null) => go(m ? `body/${m}` : 'body', true), []);
-  useScene({ play: null, tint, view: { across: 0.5, turn: muscle ? facing(muscle) : side === 'front' ? 0 : 180, zoom: 0.98 }, pick, label: muscle });
+  useScene({ play: null, tint, view: { across: tight ? 0.66 : 0.5, turn: muscle ? facing(muscle) : side === 'front' ? 0 : 180, zoom: 0.98 }, pick, label: muscle });
   const hard = MUSCLES.filter((m) => loads[m].word === 'trained hard').sort((a, b) => loads[b].value - loads[a].value);
   const day = engine.dayOf(at);
   const today = engine.dayOf(now);

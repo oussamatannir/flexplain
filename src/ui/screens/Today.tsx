@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { exercise } from '../../content/exercises.ts';
 import type { ExerciseId, Session, SessionItem, Snapshot } from '../../contracts/types.ts';
-import { Reasons, Title, useNow, useWide, WeightPicker } from '../bits.tsx';
+import { Reasons, Title, useNow, useTight, useWide, WeightPicker } from '../bits.tsx';
 import { engine } from '../deps.ts';
 import { dose, headlineValue, list, longDate, plural, shortName, upperFirst, weekday, weight, when } from '../format.ts';
 import { lineOf } from '../lines.ts';
@@ -24,6 +24,7 @@ function sentence(items: SessionItem[], first: boolean): string {
 
 export function Today({ snap, picked }: { snap: Snapshot; picked: string | undefined }) {
   const wide = useWide();
+  const tight = useTight();
   const now = useNow();
   const today = engine.dayOf(now);
   const active = activeSession(snap);
@@ -34,7 +35,7 @@ export function Today({ snap, picked }: { snap: Snapshot; picked: string | undef
   const chosen = items.find((i) => i.prescription.exerciseId === picked) ?? (wide ? items[0] : undefined);
   const id = chosen?.prescription.exerciseId ?? items[0]?.prescription.exerciseId ?? 'squat';
   const shownWeight = items.find((i) => i.prescription.exerciseId === id);
-  useScene({ play: id, plates: platesOn(id, shownWeight?.override ?? shownWeight?.prescription.weight, snap.equipment), tint: tintOf(id), line: exercise(id).slot, view: { across: wide ? 0.55 : 0.5, zoom: 0.96 } });
+  useScene({ play: id, plates: platesOn(id, shownWeight?.override ?? shownWeight?.prescription.weight, snap.equipment), tint: tintOf(id), line: exercise(id).slot, view: { across: tight ? 0.6 : wide ? 0.55 : 0.5, zoom: tight ? 0.8 : 0.96 } });
   if (!session) return <main className="side"><Title>Nothing is planned.</Title><div className="act"><a className="btn go" href={href('setup')}>Build a plan</a></div></main>;
 
   const resting = !active && !due;

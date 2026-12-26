@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { asset, WELCOME_PHOTO } from '../content.ts';
-import { ReasonLine, Title, useWide } from '../bits.tsx';
+import { ReasonLine, Title, useTight, useWide } from '../bits.tsx';
 import { go, here } from '../router.ts';
 import { tintOf, useScene } from '../stage.tsx';
 import { getState, openExample, switchTo } from '../state.ts';
@@ -14,8 +14,9 @@ const DEMO: Prescription = {
 
 export function Welcome({ own }: { own: boolean }) {
   const wide = useWide();
+  const tight = useTight();
   const [busy, setBusy] = useState(false);
-  useScene({ play: 'deadlift', tint: tintOf('deadlift'), line: 'hinge', view: { across: wide ? 0.57 : 0.5, zoom: wide ? 1 : 0.95 } });
+  useScene({ play: 'deadlift', tint: tintOf('deadlift'), line: 'hinge', view: { across: tight ? 0.6 : wide ? 0.57 : 0.5, zoom: tight ? 0.8 : wide ? 1 : 0.95 } });
   const example = async () => {
     setBusy(true);
     await openExample();
