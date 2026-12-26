@@ -23,7 +23,7 @@ const ROWS: Row[] = [
   // dumbbells
   ['goblet-squat', 'Goblet squat', 'squat', 'lower', 'dumbbell', 'big', ['quads', 'glutes'], ['adductors', 'hamstrings', 'forearms'], ['knee', 'hip', 'ankle', 'wrist']],
   ['dumbbell-romanian-deadlift', 'Romanian deadlift', 'hinge', 'lower', 'dumbbells', 'big', ['hamstrings', 'glutes'], ['lower_back', 'forearms'], ['lower_back', 'hip']],
-  ['one-arm-row', 'One-arm row', 'pull', 'upper', 'dumbbell', 'big', ['lats', 'upper_back'], ['biceps', 'forearms'], ['shoulder', 'elbow', 'lower_back'], { perSide: true, bench: 'incline' }],
+  ['one-arm-row', 'One-arm row', 'pull', 'upper', 'dumbbell', 'big', ['lats', 'upper_back'], ['biceps', 'forearms'], ['shoulder', 'elbow', 'lower_back'], { perSide: true }],
   ['dumbbell-bench-press', 'Dumbbell bench press', 'push', 'upper', 'dumbbells', 'big', ['chest'], ['triceps', 'shoulders'], ['shoulder', 'elbow', 'wrist'], { bench: 'flat' }],
   ['incline-dumbbell-press', 'Incline dumbbell press', 'push', 'upper', 'dumbbells', 'big', ['chest', 'shoulders'], ['triceps'], ['shoulder', 'elbow', 'wrist'], { bench: 'incline' }],
   ['dumbbell-shoulder-press', 'Dumbbell shoulder press', 'push', 'upper', 'dumbbells', 'big', ['shoulders'], ['triceps', 'traps'], ['shoulder', 'elbow', 'wrist', 'neck']],

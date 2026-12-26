@@ -91,7 +91,7 @@ export const HOWTO: Record<ExerciseId, HowTo> = {
     feel: 'Back of the thighs and glutes.',
   },
   'one-arm-row': {
-    steps: ['Put one knee on the bench and lean the hand of the same side on the raised back rest.', 'Hold the dumbbell in the other hand with your arm straight and your back flat.', 'Pull the dumbbell toward your hip.', 'Lower it slowly. Finish one side, then change.'],
+    steps: ['Put one knee on the bench and lean the hand of the same side on the raised back rest. No bench? Lean on a sturdy chair or table and keep both feet on the floor.', 'Hold the dumbbell in the other hand with your arm straight and your back flat.', 'Pull the dumbbell toward your hip.', 'Lower it slowly. Finish one side, then change.'],
     mistakes: ['Turning the body to lift: keep both shoulders level.', 'Pulling to the armpit: aim for your hip.'],
     feel: 'Side and upper part of the back.',
   },
