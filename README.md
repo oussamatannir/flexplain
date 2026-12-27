@@ -2,6 +2,8 @@
 
 **The trainer that shows why.** A strength training web app for home or a basic gym. It plans your week, picks today's weights, and opens every number so you can check how it got there.
 
+**Try it: [flexplain.vercel.app](https://flexplain.vercel.app)**. No account needed. Press "Look around with example data" for a quick look.
+
 ![Today: four of six exercises go up, with the reason for each one](docs/today.jpg)
 
 ## What it does
@@ -46,6 +48,7 @@ Press "Look around with example data" to see eight weeks of training without typ
 npm test                                        # training rules, storage and movements
 npx playwright install webkit                   # once, for the iPhone run
 npm run build && npm run e2e                    # whole workouts in a browser
+SITE=https://flexplain.vercel.app/ npm run e2e  # the same, on the published site
 ```
 
 The browser tests use Microsoft Edge for the laptop and phone sizes, and Safari's engine for the iPhone size. They do a first workout with a reload in the middle, come back three days later, train with the network off, and fail if the page contacts any other site. The training rules are also checked against randomly generated training histories.
